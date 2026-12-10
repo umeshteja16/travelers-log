@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.vercel/
+*.log
+tsconfig.tsbuildinfo
+.env*
+!.env.local.example
+.travelers-log/
+/uploads/
+/backups/
+travelers-log-*.zip
+travelers-log-*.json
