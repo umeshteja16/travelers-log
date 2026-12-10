@@ -1,6 +1,10 @@
 # Traveler’s Log
 
-A private Markdown journal for one person per deployment. Start with a local folder for your notes and PDFs. You can write, search, and back up your journal without a cloud account.
+A private Markdown journal for one person. Host your own copy and open it from any device with a browser and an internet connection. Sign in with a username and password you choose. The journal asks for no email address, phone number, or social login. You can also run it entirely on your own computer without a cloud account.
+
+**Who can read my journal?** The public GitHub repository contains the app code. Your entries and credentials stay in your own deployment. Someone who finds the repository or opens your hosted URL in a fresh browser still needs your journal login to read your notes. A browser where you are already signed in can reopen the journal, so sign out when using a shared device.
+
+**Will the visit appear in browser history?** It can. Signing out clears the journal’s private offline cache on that browser. The browser can still retain the site address in its history, downloaded backups remain on the device, and a hosting provider may keep request logs.
 
 Want your own named copy on GitHub and Vercel? Follow the [beginner setup and deployment guide](SETUP.md). It includes a prompt you can give a coding agent.
 
