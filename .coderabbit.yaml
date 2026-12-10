@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: en-US
+reviews:
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "lib/**"
+      instructions: "Check that changes preserve access to existing single-user journals, browser drafts and ZIP backups. Review local and private Blob storage behavior when relevant."

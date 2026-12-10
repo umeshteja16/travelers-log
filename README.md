@@ -2,6 +2,8 @@
 
 A private Markdown journal for one person per deployment. Start with a local folder for your notes and PDFs. You can write, search, and back up your journal without a cloud account.
 
+Want your own named copy on GitHub and Vercel? Follow the [beginner setup and deployment guide](SETUP.md). It includes a prompt you can give a coding agent.
+
 ## Start a local journal
 
 Install Git and Node.js 24 with npm. The initial install and Next.js font downloads require internet access. Run these commands in a terminal:
